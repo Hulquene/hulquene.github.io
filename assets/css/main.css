@@ -529,7 +529,32 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.15; text-wrap: balance; }
 .case-facts dt { color: var(--graphite); }
 .case-facts dd { font-weight: 500; }
 
-.case-stack { margin-top: var(--sp-5); color: var(--graphite); font-size: var(--fs-sm); }
+.case-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-5);
+}
+.case-stack li {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: var(--sp-1) var(--sp-3);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.case-stack li:nth-child(6n + 1) { background: #e9e9f4; border-color: #d3d3e6; color: #39395f; }
+.case-stack li:nth-child(6n + 2) { background: #fff0ed; border-color: #f3d4ce; color: #87392e; }
+.case-stack li:nth-child(6n + 3) { background: #e8f4fa; border-color: #cce3ef; color: #15516c; }
+.case-stack li:nth-child(6n + 4) { background: #e8f4ed; border-color: #cce5d6; color: #205b3b; }
+.case-stack li:nth-child(6n + 5) { background: #fbf1dd; border-color: #f0dfb9; color: #72531c; }
+.case-stack li:nth-child(6n) { background: #f2eaf5; border-color: #e1d2e8; color: #5d3d6c; }
+.case-stack li:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 4px 12px rgba(37, 48, 65, 0.14); }
+.case-link { margin-top: var(--sp-4); }
 
 /* Destaque: reserve.ao ocupa mais largura e título maior */
 .case--featured { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
@@ -583,7 +608,7 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.15; text-wrap: balance; }
   font-weight: 600;
 }
 .about-path .about-sub { margin-top: 0; }
-.about-text .about-stack { margin-top: var(--sp-2); color: var(--graphite); }
+.about-text .about-stack { margin-top: var(--sp-2); }
 
 .path { margin-top: var(--sp-4); border-top: 1px solid var(--line); }
 .path li {
