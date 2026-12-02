@@ -538,15 +538,17 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.15; text-wrap: balance; }
 .case-stack li {
   display: inline-flex;
   align-items: center;
+  gap: var(--sp-2);
   min-height: 2rem;
   padding: var(--sp-1) var(--sp-3);
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: var(--r);
   font-size: var(--fs-sm);
   font-weight: 600;
   line-height: 1.2;
   transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
+.case-stack li i { font-size: 1.1em; }
 .case-stack li:nth-child(6n + 1) { background: #e9e9f4; border-color: #d3d3e6; color: #39395f; }
 .case-stack li:nth-child(6n + 2) { background: #fff0ed; border-color: #f3d4ce; color: #87392e; }
 .case-stack li:nth-child(6n + 3) { background: #e8f4fa; border-color: #cce3ef; color: #15516c; }
